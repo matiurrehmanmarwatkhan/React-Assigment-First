@@ -30,7 +30,7 @@ function App() {
         {/* Profile Image */}
         <div className="image-container">
           <img
-            src="public/protfolio_image.png"
+            src="../public/protfolio_image.png"
             alt="Mati Ur Rehman - Profile"
             className="profile-image"
           />
